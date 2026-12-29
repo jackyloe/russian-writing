@@ -1,0 +1,6 @@
+俄语手记 / Пишем по-русски
+本目录中的朗读由 Piper 以 ru_RU-ruslan-medium 合成，用于个人非商业语言学习，供跟读参考，个别合成重音、断句可能与真人不同。
+Voice model card https://huggingface.co/rhasspy/piper-voices/blob/main/ru/ru_RU/ruslan/medium/MODEL_CARD
+RUSLAN corpus https://ruslan-corpus.github.io/
+The generated speech recordings in this folder are provided under CC BY-NC-SA 4.0. They are original exercises synthesized with Piper, with pauses added and converted to MP3.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
